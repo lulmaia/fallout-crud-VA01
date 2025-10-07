@@ -100,6 +100,36 @@ Abaixo está o relatório de cobertura dos testes realizados:
 
 Observação: Apenas uma pequena linha no CharacterService.js não foi coberta, mas todas as funcionalidades críticas possuem testes completos.
 
+## 📋 Regras de Negócio Testadas
+
+### RN01 - Criação de Personagens
+- ✅ **Teste**: Criação com dados válidos (nome, facção, nível)
+- ✅ **Teste**: Validação de nome obrigatório
+- ✅ **Teste**: Validação de facção obrigatória
+- ✅ **Teste**: Validação de nível obrigatório e numérico
+- ✅ **Teste**: Geração automática de ID sequencial
+
+### RN02 - Listagem de Personagens
+- ✅ **Teste**: Retorno de lista vazia quando não há personagens
+- ✅ **Teste**: Retorno de todos os personagens cadastrados
+
+### RN03 - Busca por ID
+- ✅ **Teste**: Busca de personagem existente
+- ✅ **Teste**: Erro ao buscar personagem inexistente
+
+### RN04 - Atualização de Personagens
+- ✅ **Teste**: Atualização de campo individual
+- ✅ **Teste**: Atualização de múltiplos campos
+- ✅ **Teste**: Manutenção de campos não alterados
+
+### RN05 - Exclusão de Personagens
+- ✅ **Teste**: Exclusão de personagem existente
+- ✅ **Teste**: Erro ao tentar excluir personagem inexistente
+- ✅ **Teste**: Remoção completa do personagem da lista
+
+### Correspondência Testes x Regras
+Todos os cenários de negócio definidos possuem testes unitários correspondentes, garantindo que as regras sejam respeitadas e validadas automaticamente.
+
 ## 📝 Observações Técnicas
 - Projeto configurado com ES Modules (`"type": "module"` no package.json)
 - Jest executado com flag `--experimental-vm-modules` para suporte a ES Modules
